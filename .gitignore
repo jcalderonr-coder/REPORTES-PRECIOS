@@ -1,0 +1,59 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.userprefs
+*.pidb
+*.booproj
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains Rider / IntelliJ
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# Local secrets / DLL files / sensitive config
+local-secrets/
+
+# App settings (keep appsettings.template.json committed)
+appsettings.json
+appsettings.*.json
+!appsettings.template.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Publish output
+publish/
+
+# MAUI / Xamarin
+*.ipa
+*.apk
+*.aab
+*.dSYM
+*.dSYM.zip
+
+# Test results
+TestResults/
+coverage/
+
+# Misc
+*.log
+Thumbs.db
